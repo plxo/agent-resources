@@ -1,0 +1,5 @@
+dependencies = [
+    {path = "./skills/hello-world", type = "skill"},
+    {path = "./commands/hello-world.md", type = "command"},
+    {path = "./agents/hello-world.md", type = "agent"},
+]
