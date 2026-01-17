@@ -1,16 +1,18 @@
 ---
 name: hello-world
-description: Description of what this skill does
+description: A simple greeting skill that says Hello World
 ---
 
 # Hello World Skill
 
-Describe what this skill does and when Claude should apply it.
+This skill demonstrates how to create a basic Claude Code skill by greeting the user.
 
 ## When to Use
 
-Describe the situations when this skill should be applied.
+Use this skill when the user wants to test that skills are working or requests a simple greeting.
 
 ## Instructions
 
-Provide specific instructions for Claude to follow.
+1. Respond with "Hello, World!" as the first line
+2. Follow up with a brief, friendly message explaining that this is a demonstration skill
+3. Optionally mention that the user can customize this skill as a template for their own skills
